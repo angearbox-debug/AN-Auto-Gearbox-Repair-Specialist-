@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Automatic gearbox repair, rebuild, diagnostics and transmission service.">
+<title>Automatic Gearbox Repair Specialist</title>
+<style>
+:root{--navy:#061827;--navy2:#102d43;--yellow:#ffd21a;--red:#e52e2e;--white:#fff;--muted:#c5d0da}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#122536;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,92%);margin:auto}
+.top{background:#020d17;color:#e6edf3;padding:9px 0;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:2px solid var(--yellow)}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:19px;letter-spacing:1px}.logo b{color:var(--yellow)}
+.links{display:flex;gap:24px;font-weight:bold;font-size:14px}.links a:hover{color:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:#071827;padding:13px 21px;border-radius:30px;font-weight:900;border:0;cursor:pointer}
+.btn.red{background:var(--red);color:white}.btn.ghost{background:transparent;border:1px solid #a9bac8;color:white}
+.hero{background:radial-gradient(circle at 80% 25%,#244d67,transparent 30%),linear-gradient(120deg,#03111e,#12334b 65%,#061827);color:white;padding:82px 0}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.kicker{color:var(--yellow);font-size:13px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-2px;margin:18px 0}
+h1 span{color:var(--yellow)}
+.hero p{font-size:18px;color:#d8e2ea;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.gear-art{min-height:320px;border-radius:26px;border:1px solid #536c7e;background:radial-gradient(circle,#33566c,#0a2032 70%);display:grid;place-items:center;position:relative;overflow:hidden}
+.gear-art:before{content:"";position:absolute;width:230px;height:230px;border:18px dashed var(--yellow);border-radius:50%;animation:spin 35s linear infinite}
+.gear-art:after{content:"";position:absolute;width:135px;height:135px;border:12px dashed #dbe5eb;border-radius:50%;animation:spin 25s linear infinite reverse}
+.gear-art strong{font-size:130px;color:var(--yellow);z-index:1;text-shadow:0 10px 25px #000}
+@keyframes spin{to{transform:rotate(360deg)}}
+.strip{background:var(--yellow);padding:18px 0;color:var(--navy);font-weight:900}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.strip span{display:block;font-size:12px;font-weight:600}
+section{padding:76px 0}
+.heading{text-align:center;max-width:760px;margin:0 auto 38px}
+.heading h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:10px 0}
+.heading p{color:#667789}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:27px;border-radius:18px;border:1px solid #e2e8ee;box-shadow:0 9px 25px #0b22310c}
+.ico{width:52px;height:52px;background:#fff3b7;border-radius:14px;display:grid;place-items:center;font-size:27px;margin-bottom:15px}
+.card h3{margin-bottom:7px}.card p{color:#68798a}
+.dark{background:var(--navy);color:white;border-radius:24px;padding:38px}
+.dark p{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+ul.check{list-style:none;margin-top:20px}ul.check li{margin:10px 0}ul.check li:before{content:"✓";background:var(--yellow);color:var(--navy);font-weight:bold;border-radius:50%;padding:2px 7px;margin-right:10px}
+.warranty{background:#fff6d0;border:1px solid #f0dc8a;border-radius:22px;padding:28px;display:flex;gap:24px;align-items:center}
+.months{font-size:65px;font-weight:1000;color:#9a7100;line-height:1;white-space:nowrap}
+.warranty p{color:#5e6c78}
+.redband{background:linear-gradient(110deg,#e52e2e,#a91420);color:white;border-radius:22px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.redband h2{font-size:clamp(25px,4vw,40px);line-height:1.1}
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}
+.contactbox{background:white;padding:28px;border-radius:20px;border:1px solid #e1e7ed}
+.contactbox p{margin:12px 0;color:#526577}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d5dee6;border-radius:10px;font:inherit;margin:6px 0 14px}
+textarea{min-height:120px}
+footer{background:#020d17;color:#c4d0da;padding:42px 0;text-align:center}
+footer b{color:var(--yellow)}
+.wa{position:fixed;right:18px;bottom:18px;background:#1dbd65;color:white;padding:13px 19px;border-radius:30px;font-weight:bold;box-shadow:0 8px 25px #0003;z-index:12}
+@media(max-width:800px){.hero-grid,.two,.contact{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.links{gap:12px;font-size:12px}.strip .wrap{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){nav{align-items:flex-start;padding:18px 0;flex-direction:column}.links{flex-wrap:wrap}.hero{padding:58px 0}.grid{grid-template-columns:1fr}.warranty,.redband{flex-direction:column;align-items:flex-start}.months{font-size:54px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>SMOOTH DRIVE • BETTER PERFORMANCE • LONGER LIFE</span><span>CALL / WHATSAPP: 017 295 2278</span></div></div>
+<header><nav class="wrap"><a class="logo" href="#home">AUTOMATIC <b>GEARBOX SPECIALIST</b></a><div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">Why Us</a><a href="#warranty">Warranty</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="kicker">Your trusted gearbox solution</div><h1>AUTOMATIC<br><span>GEARBOX REPAIR</span><br>SPECIALIST</h1><p>Expert care for a smoother tomorrow. Accurate diagnosis, professional repair and rebuild, and quality parts to help keep you moving.</p><div class="actions"><a class="btn" href="#contact">GET A QUOTE</a><a class="btn ghost" href="https://wa.me/60172952278" target="_blank">WHATSAPP / CALL</a></div></div><div class="gear-art" aria-label="Gearbox illustration"><strong>⚙</strong></div></div></section>
+<div class="strip"><div class="wrap"><div>✓ EXPERIENCED TECHNICIANS<span>Skilled & certified</span></div><div>⚙ QUALITY ASSURANCE<span>Every repair guaranteed*</span></div><div>◷ FAST & RELIABLE SERVICE<span>Minimize your downtime</span></div><div>◆ COMPETITIVE PRICES<span>Great value, no hidden cost</span></div></div></div>
+<section id="services"><div class="wrap"><div class="heading"><div class="kicker">Our expertise</div><h2>Complete Automatic Gearbox Services</h2><p>Professional transmission care for a smoother, more confident drive.</p></div><div class="grid">
+<article class="card"><div class="ico">⚙</div><h3>Overhaul</h3><p>Complete transmission overhaul and rebuild based on inspection and diagnosed condition.</p></article>
+<article class="card"><div class="ico">◉</div><h3>Torque Converter Service</h3><p>Service and repair support for smooth and efficient torque converter operation.</p></article>
+<article class="card"><div class="ico">🔧</div><h3>Repair & Replacement of Faulty Parts</h3><p>Professional repair and replacement using genuine and quality parts where available.</p></article>
+<article class="card"><div class="ico">💧</div><h3>Transmission Flush</h3><p>Clean system, better performance. Fluid service based on your vehicle requirements.</p></article>
+<article class="card"><div class="ico">⌕</div><h3>Diagnosis & Troubleshooting</h3><p>Accurate fault detection with advanced diagnostic tools.</p></article>
+<article class="card"><div class="ico">🚘</div><h3>All Car Models Welcome</h3><p>Japanese, Korean, European and local brands. All car brands, all models and transmission types.</p></article>
+</div></div></section>
+<section id="about" style="padding-top:0"><div class="wrap two"><div class="dark"><div class="kicker">Why choose us</div><h2>Expert Care for a Smoother Tomorrow</h2><p>We focus on identifying the problem and explaining the recommended repair clearly.</p><ul class="check"><li>Experienced technicians</li><li>Professional repair & rebuild</li><li>Genuine & quality parts</li><li>Fast and reliable service</li><li>Competitive prices</li></ul></div><div><div class="kicker">Our promise</div><h2 style="font-size:40px;line-height:1.1;margin:12px 0">GET YOUR CAR BACK ON THE ROAD WITH CONFIDENCE!</h2><p style="color:#617184">Your Gearbox, Our Priority. Message us for price, availability and your car model.</p></div></div></section>
+<section id="warranty" style="padding-top:0"><div class="wrap"><div class="warranty"><div class="months">UP TO<br>12 MONTHS</div><div><h2>WARRANTY</h2><h3>PARTS & LABOUR</h3><p>Quality service you can trust. Warranty coverage, exclusions and exact duration should be confirmed in writing for each repair.</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="heading"><div class="kicker">Contact us now</div><h2>Your Gearbox, Our Priority</h2><p>Message us for price, availability and your car model.</p></div><div class="contact"><div class="contactbox"><h2>INQUIRY & BOOKING</h2><p><b>WhatsApp / Call:</b><br><a href="https://wa.me/60172952278">017 295 2278</a></p><p><b>Email:</b><br><a href="mailto:angearbox@gmail.com">angearbox@gmail.com</a></p><p>All car brands • All models • All transmission types</p><a class="btn" href="https://wa.me/60172952278" target="_blank">MESSAGE US ON WHATSAPP</a></div><form class="contactbox" id="enquiry"><h2>Request an Enquiry</h2><label>Your Name</label><input name="name" required placeholder="Your name"><label>Phone Number</label><input name="phone" required placeholder="Your phone number"><label>Car Model</label><input name="car" placeholder="Make, model and year"><label>Message</label><textarea name="message" placeholder="Tell us about your gearbox issue"></textarea><button class="btn" type="submit">SEND ENQUIRY BY EMAIL</button><p style="font-size:12px">Your email app will open with the enquiry prepared. It will not send automatically.</p></form></div></div></section>
+</main>
+<footer><div class="wrap"><b>AUTOMATIC GEARBOX REPAIR SPECIALIST</b><p>We Keep You Moving • Smooth Drive • Better Performance • Longer Life</p><p>© <span id="year"></span> All rights reserved.</p></div></footer>
+<a class="wa" href="https://wa.me/60172952278" target="_blank">WhatsApp Us</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit',function(e){
+ e.preventDefault();const d=new FormData(this);
+ const subject=encodeURIComponent('Gearbox repair enquiry');
+ const body=encodeURIComponent('Name: '+d.get('name')+'\\nPhone: '+d.get('phone')+'\\nCar: '+d.get('car')+'\\nMessage: '+d.get('message'));
+ window.location.href='mailto:angearbox@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
